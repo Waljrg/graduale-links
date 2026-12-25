@@ -248,6 +248,23 @@
 </style>
 </head>
 <body>
+<div id="cierreApp" role="alertdialog" aria-labelledby="cierreTitulo" style="position:fixed;inset:0;z-index:2147483647;overflow:auto;display:flex;padding:24px;background:linear-gradient(160deg,#2a0f45,#12061f);font-family:Inter,sans-serif;text-align:center">
+  <style>body{overflow:hidden}</style>
+  <div style="margin:auto;max-width:420px;width:100%;background:#fff;color:#2b2233;border-radius:24px;border-top:6px solid #d4af37;padding:36px 26px;box-shadow:0 20px 60px rgba(0,0,0,.45)">
+    <img src="icon.svg" alt="" width="72" height="72">
+    <p style="margin:14px 0 4px;font-size:.75rem;letter-spacing:3px;text-transform:uppercase;color:#8a6d1d">Aviso oficial</p>
+    <h1 id="cierreTitulo" style="margin:0 0 16px;font-family:Cinzel,serif;font-size:1.45rem;color:#4a1570">Esta aplicación ya no existe</h1>
+    <p style="margin:0 0 12px;line-height:1.65">Se informa que la aplicación <b>Graduale Nostrum</b> ha dejado de pertenecer a Waljrg. En consecuencia, sus funciones se han cerrado de forma definitiva y ya no se encuentra disponible.</p>
+    <p style="margin:0 0 12px;line-height:1.65">Esta decisión obedece a que la aplicación no cumplía con los estándares de calidad requeridos para ofrecer un servicio adecuado.</p>
+    <p style="margin:0 0 12px;line-height:1.65">El servicio se ha migrado a un sistema más profesional, desarrollado por <b>Walterium</b>, con el propósito de brindar una aplicación más completa, útil y confiable.</p>
+    <p style="margin:0 0 12px;line-height:1.65">Para continuar consultando los cantos, es necesario instalar la nueva aplicación <b>Graduale</b>. Una vez instalada, es importante desinstalar la versión anterior, que quedará obsoleta.</p>
+    <h2 style="margin:22px 0 10px;font-size:1.1rem;color:#4a1570">¿Desea continuar?</h2>
+    <a href="https://gradualenostrum.github.io/graduale-links/" style="display:inline-block;min-width:110px;margin:6px;padding:13px 24px;border-radius:30px;border:2px solid #4a1570;font:600 1rem Inter,sans-serif;text-decoration:none;cursor:pointer;background:#4a1570;color:#fff">Sí</a>
+    <button type="button" onclick="window.close();document.getElementById('avisoNo').hidden=false" style="display:inline-block;min-width:110px;margin:6px;padding:13px 24px;border-radius:30px;border:2px solid #4a1570;font:600 1rem Inter,sans-serif;text-decoration:none;cursor:pointer;background:#fff;color:#4a1570">No</button>
+    <p id="avisoNo" hidden style="margin:12px 0 0;font-size:.9rem">Ya se puede cerrar esta página.</p>
+  </div>
+</div>
+
 
 <div class="topbar">
   <div class="wrap"><i class="fa-solid fa-scroll"></i><span>Graduale Nostrum</span></div>
